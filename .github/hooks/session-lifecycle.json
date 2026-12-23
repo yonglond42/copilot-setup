@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "python3 .github/scripts/copilot-session-hook.py sessionStart",
+        "powershell": "python .github/scripts/copilot-session-hook.py sessionStart"
+      }
+    ],
+    "userPromptSubmitted": [
+      {
+        "type": "command",
+        "bash": "python3 .github/scripts/copilot-session-hook.py userPromptSubmitted",
+        "powershell": "python .github/scripts/copilot-session-hook.py userPromptSubmitted"
+      }
+    ]
+  }
+}
