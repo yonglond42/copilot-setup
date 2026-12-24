@@ -7,6 +7,7 @@ This repository is the canonical, version-controlled home for foundational Copil
 - Keep guidance concise and add scoped instructions only when a clear need exists.
 - Do not copy private source code, credentials, tokens, or other sensitive material into this repository.
 - Update curated context only when there is a concrete, verified change worth carrying forward.
+- For every code change, PR review, CI/deployment workflow, or release task, apply the `security-release-readiness` skill before proceeding. Scale the checklist to risk, mark inapplicable controls with a reason, and report evidence and gaps. Verify enforcement in the relevant repository, CI, or deployment configuration rather than assuming guidance enforces it.
 
 ## Changes and investigations
 
