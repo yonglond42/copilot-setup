@@ -4,7 +4,7 @@ This repository contains foundational GitHub Copilot configuration for sessions 
 
 ## Configuration
 
-- `.github/copilot-instructions.md`: general Copilot guidance.
+- `.github/copilot-instructions.md`: repository-wide Copilot guidance.
 - `.github/agents/`: reusable, purpose-specific Copilot agents.
 - `.github/skills/`: reusable Copilot skills.
 - `.github/hooks/`: hooks that run during Copilot sessions in this trusted repository.
