@@ -13,7 +13,7 @@ This repository is the canonical, version-controlled home for foundational Copil
 
 - Before creating a code-change branch or worktree, fetch the latest base (`upstream/<default-branch>` when an upstream remote exists; otherwise `origin/main`) and base the work on that remote ref, not a stale local branch. If the remote base advances or conflicts with requested changes, treat the latest remote version as authoritative and reconcile without overwriting it. Keep changes reviewable; do not create local commits without the user's explicit confirmation.
 - Before creating a local commit (only after explicit user confirmation), fetch and sync the work branch with the latest `upstream/main`, or `origin/main` when no upstream remote exists. Treat remote `main` as authoritative when resolving conflicts.
-- Keep sessions and responses concise. For investigations and technical spikes, include a diagram whenever feasible and ground it in concrete examples. For example, an HTTP-flow diagram should show the components, representative request/response payloads, and how data moves between them.
+- Keep sessions and responses concise. For investigations and technical spikes, include a diagram whenever feasible. When illustrating examples, solutions, data flows, or workflows, use ASCII diagrams by default and ground them in concrete examples; an HTTP-flow diagram, for example, should show components, representative request/response payloads, and how data moves between them.
 
 ## Session status
 
